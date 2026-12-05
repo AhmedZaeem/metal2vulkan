@@ -1,5 +1,17 @@
 # metal2vulkan
 
+> ## ⚠️ This is a fork. This branch is upstream, unchanged except for this note.
+>
+> This fork follows [steelbrain/metal2vulkan](https://github.com/steelbrain/metal2vulkan). The
+> branch `upstream` is upstream's `master` as of 2026-12-05 with nothing changed but this notice.
+>
+> **The fork's own changes live on the branch
+> [`local/integ-ab`](https://github.com/AhmedZaeem/metal2vulkan/tree/local/integ-ab), which was
+> written with AI coding agents (Claude). USE IT AT YOUR OWN DISCRETION AND AT YOUR OWN RISK:** it
+> was made and tested on one machine only (NVIDIA RTX A5000 Laptop GPU), was never reviewed by the
+> upstream maintainers, and is based on upstream as of 2026-10, thousands of commits behind this
+> branch.
+
 [![License: GPL-2.0-or-later OR LGPL-3.0-or-later](https://img.shields.io/badge/License-GPL%202.0%20or%20later%20OR%20LGPL%203.0%20or%20later-blue.svg)](LICENSE)
 
 metal2vulkan runs Metal shaders and Metal programs on Vulkan. It reads **Metal AIR** (a metallib,
